@@ -1,9 +1,15 @@
 # Yona Universal Repo
 
-A catalog of third-party app-source URLs for sideloading tools such as eSign, Scarlet, SideStore, AltStore, and compatible clients.
+A public, Feather-compatible app source for iOS sideloading clients.
 
-## Sources
+## Import this feed
 
-The unique URLs supplied for this catalog are listed in [`sources.json`](./sources.json). Add each source directly in a sideloading app that supports its feed format. Source formats vary, so this catalog is a directory of links, not a single installable feed that every sideloading app can consume.
+Use this URL in Feather, ESign, and compatible AltStore/SideStore clients:
 
-These sources are independently maintained and may change, become unavailable, or offer apps with different licensing and security properties. Check each source and app before installing; use only apps you are authorized to use.
+`https://raw.githubusercontent.com/yathdia/Yona-universal-Repo/main/apps.json`
+
+## Source catalog
+
+The original supplied source URLs are preserved in [`sources.json`](./sources.json). The aggregate feed is built from sources that returned a compatible public JSON feed during the latest build.
+
+Third-party sources remain independently maintained. Apps may change or disappear, and availability is not guaranteed. Review every app and source before installation.
