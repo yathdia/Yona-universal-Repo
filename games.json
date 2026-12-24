@@ -1,0 +1,148 @@
+{
+  "name": "Yona Universal Repo - Games",
+  "identifier": "com.yona.universal.games",
+  "subtitle": "Game and emulator catalog",
+  "description": "A curated feed containing games and game emulators.",
+  "iconURL": "https://raw.githubusercontent.com/khcrysalis/Feather/main/Feather/Assets.xcassets/AppIcon.appiconset/Icon.png",
+  "website": "https://github.com/yathdia/Yona-universal-Repo",
+  "tintColor": "8B5CF6",
+  "sourceURL": "https://raw.githubusercontent.com/yathdia/Yona-universal-Repo/main/apps.json",
+  "featuredApps": [
+    "com.apple.compilers.l2vm.clang.1_0",
+    "com.nianticlabs.pokemongo",
+    "com.xiaoji.wuziqi",
+    "com.rileytestut.Delta.Beta",
+    "com.antique.Sudachi"
+  ],
+  "apps": [
+    {
+      "name": "Mini Metro",
+      "bundleIdentifier": "com.apple.compilers.l2vm.clang.1_0",
+      "developerName": "Dinosaur Polo Club",
+      "subtitle": "Build a better subway",
+      "version": "1.41",
+      "versionDate": "2020-04-11T14:30:00-07:00",
+      "versionDescription": "Mini Metro is now stopping at Barcelona! Carefully manage your train lines to keep this Mediterranean metropolis moving.",
+      "downloadURL": "https://dl.orangedox.com/PandaApp/8?dl=1",
+      "localizedDescription": "Mini Metro, the sublime subway simulator, now on iPhone and iPad.\n\n\n• Included in the App Store Best of 2016\n• Mac Game of the Year in over 30 countries\n• BAFTA-nominated\n• IGF award-winning\n• IGN Mobile Game of the Year nominee\n• Included in Gamespot's Best Mobile Games of 2016",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/cb/67/7c/cb677c82-d048-ed44-a13a-a5fdb22f1b08/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-85-220.png/1024x1024.jpg",
+      "tintColor": "6592be",
+      "size": 132379023,
+      "screenshotURLs": [
+        "https://images-na.ssl-images-amazon.com/images/I/71M2LPAJWSL.png",
+        "https://pbs.twimg.com/media/Dz8boYtWkAIggb-.jpg"
+      ]
+    },
+    {
+      "name": "iPoGo",
+      "bundleIdentifier": "com.nianticlabs.pokemongo",
+      "version": "2.9.3",
+      "versionDate": "2023-06-04",
+      "size": 123882886,
+      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/06-04-2023/iPoGo-2.9.3.ipa",
+      "developerName": "ipogo",
+      "localizedDescription": "Pokemon GO with a bunch of cheats, including joystick-to-walk, increased catch accuracy, sniping, teleporting, etc. USE RESPONSIBLY, OVERUSE CAN GET YOU BANNED.\nLast updated: 09-09-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.nianticlabs.pokemongo.png"
+    },
+    {
+      "name": "Egg3DS",
+      "bundleIdentifier": "com.xiaoji.wuziqi",
+      "version": "1.0",
+      "versionDate": "2023-04-19",
+      "size": 102336206,
+      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/04-19-2023/Egg3DS-1.0.ipa",
+      "developerName": "EGG-3DS",
+      "localizedDescription": "3DS emulator for iOS, apparently needs a special controller to work, test at your own discretion\nLast updated: 09-23-2023\nStatus: ⚠️",
+      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.xiaoji.wuziqi.png"
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta.Beta",
+      "version": "1.4b4",
+      "versionDate": "2022-11-10",
+      "size": 42958876,
+      "downloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/Update/Delta-1.4b4.ipa",
+      "developerName": "AltStore Official",
+      "localizedDescription": "Emulator for GBA, N64, and NDS\nLast updated: 09-23-2023\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/icons/com.rileytestut.Delta.Beta.png"
+    },
+    {
+      "name": "Sudachi",
+      "bundleIdentifier": "com.antique.Sudachi",
+      "version": "0.0.1.7.6",
+      "versionDate": "2024-10-13",
+      "size": 16468002,
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Sudachi/Sudachi-0.0.1.7.6.ipa",
+      "developerName": "jarrodnorwell",
+      "localizedDescription": "Sudachi is the world's first Nintendo Switch emulator for iPad and iPhone, developed from the Yuzu base and utilizing a tailored MoltenVK for the Vulkan rendering, coded in C++, Objective-C, and Swift. Note: Now merged into a new app: Folium. Please refer to its description for more details.\nLast updated: 03-15-2024\nStatus: ❌",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.antique.Sudachi.png"
+    },
+    {
+      "name": "Limon",
+      "bundleIdentifier": "com.antique.Limon",
+      "version": "1.0.8.4",
+      "versionDate": "2024-10-09",
+      "size": 17299572,
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Limon/Limon-1.0.8.4.ipa",
+      "developerName": "emuPlace",
+      "localizedDescription": "Nintendo 3DS emulator for iPad and iPhone built from Citra. It incorporates experimental Vulkan renderer from GPUcode via MoltenVK. Note: Now merged into a new app: Folium. Please refer to its description for more details.\nLast updated: 01-27-2024\nStatus: ❌",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.antique.Limon.png"
+    },
+    {
+      "name": "Ignited",
+      "bundleIdentifier": "com.litritt.ignited",
+      "version": "1.10",
+      "versionDate": "2024-10-01",
+      "size": 35402158,
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Ignited/Ignited-1.10.ipa",
+      "developerName": "LitRitt",
+      "localizedDescription": "Forked from Delta, this is a multi-core emulator front-end for iOS devices. It offers an attractive user interface and a suite of features not typically found in other emulators.\nLast updated: 03-29-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.litritt.ignited.png"
+    },
+    {
+      "name": "HPHogwartsMystery",
+      "bundleIdentifier": "com.tinyco.potter",
+      "version": "4.9.1",
+      "versionDate": "2024-10-01",
+      "size": 134103479,
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/HPHogwartsMystery/HPHogwartsMystery-4.9.1.ipa",
+      "developerName": "",
+      "localizedDescription": "",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.tinyco.potter.png"
+    },
+    {
+      "name": "GameSeagullTS",
+      "bundleIdentifier": "com.gamerdelights.gamepigeon",
+      "version": "2.1",
+      "versionDate": "2024-10-01",
+      "size": 90278934,
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/GameSeagullTS/GameSeagullTS-2.1.ipa",
+      "developerName": "donato-fiore",
+      "localizedDescription": "A updated Tweak for GamerDelights GamePigeon, now for TrollStore. Note: Install then go into gamepigeon settings inside iMessage and gameseagull should work from there!\nLast updated: 02-03-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.gamerdelights.gamepigeon.png"
+    },
+    {
+      "name": "Folium",
+      "bundleIdentifier": "com.antique.Folium",
+      "version": "1.0.5",
+      "versionDate": "2024-10-01",
+      "size": 18068021,
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Folium/Folium-1.0.5.ipa",
+      "developerName": "Jarrod Norwell (Antique)",
+      "localizedDescription": "Folium is a paid multi-system emulator that merge Limon and other of Jarrod's emulators into one central app. It currently supports 3DS (Citra), NES (Kiwi) and Switch (Yuzu). Please refrain from opening issues here; instead, consider joining their Discord server or ask for any questions here.\nLast updated: 03-27-2024\nStatus: ❔",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.antique.Folium.png"
+    },
+    {
+      "name": "Flycast",
+      "bundleIdentifier": "com.flyinghead.Flycast",
+      "version": "2.3",
+      "versionDate": "2024-10-01",
+      "size": 16799249,
+      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/Flycast/Flycast-2.3.ipa",
+      "developerName": "flyinghead",
+      "localizedDescription": "Emulator that supports multiple platforms, including Sega Dreamcast, Naomi, Naomi 2, and Atomiswave, and it is developed from reicast. A user requested it so here it is.\nLast updated: 03-17-2024\nStatus: ✅",
+      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.flyinghead.Flycast.png"
+    }
+  ],
+  "news": []
+}
