@@ -1,11 +1,13 @@
-# Yona Universal Repo - Games
+# Yona Universal Repo
 
-A public, Feather-compatible iOS source containing games and game emulators.
+A public, Feather-compatible iOS source containing apps and games.
 
 ## Import this feed
 
-Use this URL:
+Use this URL in Feather, ESign, and compatible sideloading clients:
 
 `https://raw.githubusercontent.com/yathdia/Yona-universal-Repo/main/apps.json`
 
-The feed is intentionally limited to entries identified as games or game platforms. Third-party apps are independently maintained; review every app before installation.
+The current catalog contains 1,177 unique entries from compatible public source feeds.
+
+Third-party sources remain independently maintained. Review every app or game before installation.
