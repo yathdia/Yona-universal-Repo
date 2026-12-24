@@ -3,7 +3,7 @@
   "identifier": "com.yona.universal.repo",
   "subtitle": "Apps and games",
   "description": "A combined catalog of apps and games from compatible public source feeds.",
-  "iconURL": "https://raw.githubusercontent.com/khcrysalis/Feather/main/Feather/Assets.xcassets/AppIcon.appiconset/Icon.png",
+  "iconURL": "https://raw.githubusercontent.com/yathdia/Yona-universal-Repo/main/pigeon-icon.svg",
   "website": "https://github.com/yathdia/Yona-universal-Repo",
   "tintColor": "8B5CF6",
   "sourceURL": "https://raw.githubusercontent.com/yathdia/Yona-universal-Repo/main/apps.json",
