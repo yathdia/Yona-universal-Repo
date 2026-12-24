@@ -2,12 +2,13 @@
 
 A public, Feather-compatible iOS source containing apps and games.
 
-## Import this feed
-
-Use this URL in Feather, ESign, and compatible sideloading clients:
+## Import
 
 `https://raw.githubusercontent.com/yathdia/Yona-universal-Repo/main/apps.json`
 
-The current catalog contains 1,177 unique entries from compatible public source feeds.
+## Branding
 
-Third-party sources remain independently maintained. Review every app or game before installation.
+- Pigeon icon: [`pigeon-icon.svg`](./pigeon-icon.svg)
+- Pigeon banner: [`pigeon-banner.svg`](./pigeon-banner.svg)
+
+The feed includes category metadata for Apps and Games, including Social, Streaming, Photography, Editing, Music, Security, Emulators, Games, Utilities, Productivity, Education, Health & Fitness, Maps & Travel, Developer, and Jailbreak.
